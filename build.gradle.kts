@@ -5,7 +5,7 @@ plugins {
     id("com.apollographql.apollo3") version "4.0.0-beta.7"
     jacoco
     id("com.gradleup.shadow") version "9.3.1"
-    id("org.graalvm.buildtools.native") version "0.11.4"
+    id("org.graalvm.buildtools.native") version "0.11.5"
     `jvm-test-suite`
     idea
 }
