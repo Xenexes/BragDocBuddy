@@ -48,7 +48,7 @@ jobs:
     - name: Derive semantic version
       id: semver
       if: steps.check_initial.outputs.is_initial == 'false'
-      uses: paulhatch/semantic-version@v6.0.1
+      uses: paulhatch/semantic-version@v6.0.2
       with:
         tag_prefix: "v"
         major_pattern: "(BREAKING CHANGE:|\\w+!:)"
