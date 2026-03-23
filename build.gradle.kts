@@ -20,8 +20,8 @@ repositories {
 dependencies {
     implementation("io.github.oshai:kotlin-logging-jvm:8.0.01")
     implementation("org.slf4j:slf4j-simple:2.0.17")
-    implementation("io.insert-koin:koin-core:4.1.1")
-    implementation("io.insert-koin:koin-logger-slf4j:4.1.1")
+    implementation("io.insert-koin:koin-core:4.2.0")
+    implementation("io.insert-koin:koin-logger-slf4j:4.2.0")
 
     val ktor = "3.4.0"
     implementation("io.ktor:ktor-client-core:$ktor")
@@ -38,8 +38,8 @@ dependencies {
     implementation("com.apollographql.apollo3:apollo-engine-ktor:4.0.0-beta.7")
 
     testImplementation(kotlin("test"))
-    testImplementation("io.insert-koin:koin-test:4.1.1")
-    testImplementation("io.insert-koin:koin-test-junit5:4.1.1")
+    testImplementation("io.insert-koin:koin-test:4.2.0")
+    testImplementation("io.insert-koin:koin-test-junit5:4.2.0")
     testImplementation("com.willowtreeapps.assertk:assertk:0.28.1")
     testImplementation("org.junit.jupiter:junit-jupiter-params:6.0.3")
     testImplementation("io.mockk:mockk:1.14.9")
