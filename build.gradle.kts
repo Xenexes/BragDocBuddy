@@ -23,7 +23,7 @@ dependencies {
     implementation("io.insert-koin:koin-core:4.1.1")
     implementation("io.insert-koin:koin-logger-slf4j:4.1.1")
 
-    val ktor = "3.4.0"
+    val ktor = "3.4.1"
     implementation("io.ktor:ktor-client-core:$ktor")
     implementation("io.ktor:ktor-client-okhttp:$ktor")
     implementation("io.ktor:ktor-client-content-negotiation:$ktor")
